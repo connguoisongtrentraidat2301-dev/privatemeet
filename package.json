@@ -1,0 +1,13 @@
+{
+  "name": "minicord-call",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord-style 1-2 person P2P WebRTC Call, Screen Share & Chat app",
+  "scripts": {
+    "build": "npm --prefix server install && npm --prefix client install --include=dev && npm --prefix client run build",
+    "start": "node server/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
